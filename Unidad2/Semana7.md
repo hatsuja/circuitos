@@ -1,7 +1,5 @@
 
 
-https://github.com/user-attachments/assets/daa6a8a1-4884-4454-90a2-60ccb7a74000
-
 # Semana 7: Latches y Señal de Reloj
 
 En esta semana pasamos de hacer circuitos que solo reaccionan al momento a crear circuitos que tienen **memoria**, es decir, que pueden guardar un dato (un `1` o un `0`) aunque dejemos de presionar el botón.
